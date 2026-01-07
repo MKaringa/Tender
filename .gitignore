@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Generated tenders
+generated_tenders/
+
+# Logs
+batch_log.csv
+
+# OS files
+.DS_Store
