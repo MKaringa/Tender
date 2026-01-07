@@ -1,8 +1,0 @@
-
-MOCK TENDER
-Title: Office Cleaning Services
-Description: Procurement of cleaning services for offices
-Requirements: Daily cleaning
-Deadline:  eco-friendly products
-
-This is a simulated tender text because OpenAI API is unavailable.

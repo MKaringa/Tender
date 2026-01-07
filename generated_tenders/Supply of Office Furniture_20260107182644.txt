@@ -1,8 +1,0 @@
-
-MOCK TENDER
-Title: Supply of Office Furniture
-Description: Procurement of office desks
-Requirements:  chairs
-Deadline:  and cabinets for new branch
-
-This is a simulated tender text because OpenAI API is unavailable.

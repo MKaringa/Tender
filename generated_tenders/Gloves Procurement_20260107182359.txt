@@ -1,8 +1,0 @@
-
-MOCK TENDER
-Title: Gloves Procurement
-Description: KEBS verified, Quality Assured, Original.
-Requirements: Must be in the industry for 5 years or above
-Deadline: 2026-03-04
-
-This is a simulated tender text because OpenAI API is unavailable.

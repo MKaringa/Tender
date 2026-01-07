@@ -1,8 +1,0 @@
-
-MOCK TENDER
-Title: Supply of Office Furniture
-Description: Procurement of office desks, chairs, and cabinets for new branch.
-Requirements: High-quality materials, ergonomic designs, warranty included.
-Deadline: 2026-01-20
-
-This is a simulated tender text because OpenAI API is unavailable.

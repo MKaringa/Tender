@@ -1,8 +1,0 @@
-
-MOCK TENDER
-Title: IT Equipment Procurement
-Description: Procurement of laptops
-Requirements:  monitors
-Deadline:  and printers for new office
-
-This is a simulated tender text because OpenAI API is unavailable.
